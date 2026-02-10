@@ -94,9 +94,10 @@ documentation will be published in each repository.
 
 ## Licensing
 
-- **Framework code** — Apache License 2.0, chosen for library-friendly use.
-  Tsūro can be embedded in proprietary and open source projects alike without
-  copyleft obligations.
+- **Framework code** — dual-licensed under LGPL 3.0 and MPL 2.0. This
+  combination ensures strong copyleft protections for the core framework while
+  allowing integration into a broad range of projects through MPL 2.0's
+  file-level copyleft.
 - **Architecture proposals** — CC BY-SA 4.0. Design documents and architectural
   decisions are shared knowledge.
 
